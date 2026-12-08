@@ -117,14 +117,14 @@
     .btn-whatsapp { background: #16a34a; color: #ffffff; }
     .btn-whatsapp:hover { background: #15803d; }
 
-    /* Hero Section */
+    /* Hero Section using 4.jpg (Glass-Canopy Entrance) */
     .hero {
       position: relative;
       min-height: 520px;
       display: flex;
       align-items: center;
       background: linear-gradient(95deg, rgba(24, 19, 17, 0.88) 0%, rgba(24, 19, 17, 0.58) 55%, rgba(24, 19, 17, 0.3) 100%),
-                  url('./facade.jpg') center/cover no-repeat;
+                  url('./4.jpg') center/cover no-repeat;
       color: #ffffff;
       padding: 64px 0;
     }
@@ -218,8 +218,8 @@
 
     .spaces-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
     }
 
     .space-card {
@@ -237,7 +237,7 @@
 
     .space-img-wrap {
       position: relative;
-      height: 220px;
+      height: 230px;
       background: #e7e5e4;
       overflow: hidden;
     }
@@ -286,15 +286,15 @@
 
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
     }
 
     .gallery-card {
       position: relative;
       border-radius: 10px;
       overflow: hidden;
-      height: 240px;
+      height: 250px;
       cursor: pointer;
       box-shadow: var(--shadow-sm);
     }
@@ -420,7 +420,7 @@
   </header>
 
   <main>
-    <!-- Hero Banner with Venue Facade Photo -->
+    <!-- Hero Banner -->
     <section class="hero">
       <div class="container">
         <div class="hero-content">
@@ -468,7 +468,7 @@
             <h2>Tailored Spaces for Every Celebration</h2>
           </div>
           <div class="filter-bar" id="space-filters">
-            <button type="button" class="filter-btn active" data-filter="all">All Spaces</button>
+            <button type="button" class="filter-btn active" data-filter="all">All Spaces (9)</button>
             <button type="button" class="filter-btn" data-filter="banquet">Indoor Banquet</button>
             <button type="button" class="filter-btn" data-filter="lawn">Open-Air Lawn</button>
             <button type="button" class="filter-btn" data-filter="decor">Entrance &amp; Ambience</button>
@@ -479,7 +479,7 @@
       </div>
     </section>
 
-    <!-- 8-Photo Venue Gallery -->
+    <!-- 9-Photo Venue Gallery -->
     <section id="gallery" class="section gallery-section">
       <div class="container">
         <div class="section-head">
@@ -592,7 +592,7 @@
         category: "banquet",
         tag: "Indoor AC Hall",
         capacity: "Capacity: 250 – 450 Guests",
-        img: "./hall.jpg",
+        img: "./7.jpg",
         desc: "Double-height luxury indoor hall with crystal chandeliers, patterned carpeting, custom stage backdrop, and banquet seating."
       },
       {
@@ -600,23 +600,23 @@
         category: "lawn",
         tag: "Open-Air Lawn",
         capacity: "Capacity: 400 – 900 Guests",
-        img: "./mandap.jpg",
+        img: "./8.jpg",
         desc: "Spacious outdoor lawn featuring floral pillar mandap structures, fairy-light tree canopies, and live buffet counters."
       },
       {
-        title: "Fairy-Light Courtyard & Catering Zone",
+        title: "Chandelier-Lit Courtyard & Dining",
         category: "lawn",
         tag: "Lawn & Dining",
         capacity: "Capacity: 300 – 700 Guests",
-        img: "./courtyard.jpg",
-        desc: "Paved open-air reception courtyard illuminated by cascading warm fairy lights and round-table guest dining."
+        img: "./1.jpg",
+        desc: "Grand reception courtyard combining overhead chandeliers, cascading fairy lights, and round-table guest dining."
       },
       {
         title: "Grand Glass-Canopy Entrance",
         category: "decor",
         tag: "Main Facade",
         capacity: "Red-Carpet Welcome",
-        img: "./facade.jpg",
+        img: "./4.jpg",
         desc: "Architectural glass-and-wood welcome portico dressed with floral drapes leading directly into the main banquet hall."
       },
       {
@@ -624,7 +624,7 @@
         category: "decor",
         tag: "Baraat & Guest Entry",
         capacity: "Designer Pathway",
-        img: "./walkway.jpg",
+        img: "./9.jpg",
         desc: "Cobblestone arrival avenue lined with ornamental planters, warm uplighting, and fairy-lit trees."
       },
       {
@@ -632,7 +632,7 @@
         category: "decor",
         tag: "Bridal Entry",
         capacity: "Photo-Ready Corridor",
-        img: "./archway.jpg",
+        img: "./6.jpg",
         desc: "White-draped colonnade topped with fresh floral arrangements and warm floor spotlights for memorable bridal entries."
       },
       {
@@ -640,7 +640,7 @@
         category: "decor",
         tag: "Ambience & Selfie Point",
         capacity: "LED-Lit Fountain",
-        img: "./fountain.jpg",
+        img: "./5.jpg",
         desc: "Five-panel mosaic waterfall wall with blue LED accents creating a serene backdrop along the main courtyard."
       },
       {
@@ -648,8 +648,16 @@
         category: "lawn",
         tag: "Varmala & Stage",
         capacity: "Full Sound & Lighting",
-        img: "./stage.jpg",
+        img: "./3.jpg",
         desc: "Elevated floral reception stage surrounded by illuminated trees, dedicated sound rig, and carpeted guest seating."
+      },
+      {
+        title: "Fairy-Light Canopy & Catering Zone",
+        category: "lawn",
+        tag: "Live Catering",
+        capacity: "Dedicated Buffet Area",
+        img: "./2.jpg",
+        desc: "Illuminated banyan-style fairy-light canopy hosting live hospitality counters and evening guest refreshments."
       }
     ];
 
